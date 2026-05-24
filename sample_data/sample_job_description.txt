@@ -1,0 +1,11 @@
+We are looking for a Python Developer Intern with strong knowledge of Python, SQL, Git, APIs, and data analysis.
+
+Responsibilities:
+- Build dashboards using Streamlit.
+- Clean and analyze data with Pandas.
+- Work with REST APIs.
+- Communicate findings through data visualization.
+
+Required Skills:
+Python, SQL, Pandas, Streamlit, Git, REST APIs, Data Analysis, Machine Learning
+

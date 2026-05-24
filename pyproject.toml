@@ -1,0 +1,9 @@
+[project]
+name = "ats-resume-analyzer"
+version = "0.1.0"
+description = "A beginner-friendly ATS resume analyzer built with Python and Streamlit."
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

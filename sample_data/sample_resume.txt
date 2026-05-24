@@ -1,0 +1,23 @@
+Sai Reddy
+Email: sai@example.com | Phone: 9999999999
+
+Summary
+Python developer with experience building data analysis dashboards and web applications.
+
+Skills
+Python, SQL, Streamlit, Pandas, Machine Learning, Data Visualization, Git, REST APIs
+
+Experience
+Software Intern
+- Built Streamlit dashboards for business reporting.
+- Cleaned and analyzed datasets using Python and Pandas.
+- Created SQL queries to support analytics workflows.
+
+Projects
+Resume Analyzer
+- Developed a Python app to compare resumes with job descriptions.
+- Added keyword matching and scoring logic.
+
+Education
+B.Tech in Computer Science
+
